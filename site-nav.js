@@ -37,7 +37,8 @@ const pages=[
   ['getting-unstuck.html','走出卡点','Unstuck'],
   ['directors-voice.html','导演声音','Voice'],
   ['perfect-opening.html','完美开场','Perfect Opening'],
-  ['perfect-endings.html','完美结尾','Perfect Endings']
+  ['perfect-endings.html','完美结尾','Perfect Endings'],
+  ['anime-storyboards.html','动漫分镜学习','Animation Storyboards']
 ];
 const nav=document.querySelector('.site-nav');
 if(nav){
