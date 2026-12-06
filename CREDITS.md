@@ -1,5 +1,74 @@
 # Credits and Source Records
 
+## Anime storyboard cards (anime-storyboards.html)
+
+New stills added for the five-across case grid. Each file is a real frame from an official studio gallery or an official story page, saved as WebP. Studio Ghibli’s gallery text says the stills may be used within the bounds of common sense (常識の範囲でご自由にお使いください). Film-still rights stay with the rights holders.
+
+### Ghost in the Shell (1995)
+
+- Stills: Production I.G official steels `c037-01`, `c174`, `c590` from https://www.production-ig.co.jp/works/ghost-in-the-shell/steels/01.html (and the following steel pages). Originals are 240×130; the site files keep that size.
+- Storyboard credit: the studio page lists 監督・絵コンテ as Mamoru Oshii. https://www.production-ig.co.jp/works/ghost-in-the-shell/index.html
+- Clip: Lionsgate Movies, “Ghost in the Shell (1995) Official 4K Re-Release Trailer”. https://www.youtube.com/watch?v=R1K__7QhLaA
+- Longer official trailer: IMAX. https://www.youtube.com/watch?v=aADTX6CmIx4
+
+### Demon Slayer: Mugen Train (2020)
+
+- Stills: official story-page scenes `img_07`, `img_16`, `img_18`. https://kimetsu.com/anime/mugenresshahen_movie/story/
+- Clip: Aniplex channel PV. https://www.youtube.com/watch?v=EFUSUcbLHK0
+
+### Studio Ghibli galleries
+
+Same release pages list the director and the release date used on each card. Nausicaä’s page notes the production was Topcraft.
+
+| Card | Gallery stills | Page | Clip |
+| --- | --- | --- | --- |
+| Castle in the Sky | 034, 035, 036 | https://www.ghibli.jp/works/laputa/ | https://www.youtube.com/watch?v=5lMRfLJGXSM |
+| Nausicaä of the Valley of the Wind | 008, 015, 040 | https://www.ghibli.jp/works/nausicaa/ | https://www.youtube.com/watch?v=zaskbIZtfxQ |
+| Howl’s Moving Castle | 006, 030, 040 | https://www.ghibli.jp/works/howl/ | https://www.youtube.com/watch?v=DJeUGpcle8s |
+| Porco Rosso | 002, 007, 010 | https://www.ghibli.jp/works/porco/ | https://www.youtube.com/watch?v=3LRyNwYg1f8 |
+| Whisper of the Heart | 009, 018, 019 | https://www.ghibli.jp/works/mimi/ | https://www.youtube.com/watch?v=J4lXUZTPAXg |
+| Kiki’s Delivery Service | 001, 009, 010 | https://www.ghibli.jp/works/majo/ | https://www.youtube.com/watch?v=t6-fT0hjTvc |
+| The Wind Rises | 001, 004, 016 | https://www.ghibli.jp/works/kazetachinu/ | https://www.youtube.com/watch?v=TXuswYJFrDM |
+| The Boy and the Heron | 013, 020, 045 | https://www.ghibli.jp/works/kimitachi/ | https://www.youtube.com/watch?v=t5khm-VjEu4 |
+| Ponyo | 025, 026, 030 | https://www.ghibli.jp/works/ponyo/ | https://www.youtube.com/watch?v=h6XP82TyFWw |
+| The Cat Returns | 005, 015, 019 | https://www.ghibli.jp/works/baron/ | https://www.youtube.com/watch?v=25aQLIj6jPM |
+| The Secret World of Arrietty | 004, 011, 024 | https://www.ghibli.jp/works/karigurashi/ | https://www.youtube.com/watch?v=DskjJGeaRQA |
+
+### Dandadan, Episode 24 (2025)
+
+- Official story page, synopsis 「激突！宇宙怪獣対巨大ロボ！」 and scene stills: https://anime-dandadan.com/story/
+- Frames used: the cockpit, the split-screen, and the green blast from that episode’s official still set.
+- Clip: MBS Animation’s official Season 2 trailer. https://www.youtube.com/watch?v=No5t3ba0w0A
+
+### Boruto, Episode 65
+
+Kept from the owner’s commit `9b23555` (“Add Boruto Episode 65 team-action storyboard study”). The three frames `boruto-1.webp`, `boruto-2.webp`, and `boruto-3.webp`, the three-beat text, the exercise, and the Crunchyroll, YouTube, and Weilin Zhang links are unchanged. Only the card chrome was rebuilt so it sits in the five-across grid.
+
+The Boy and the Heron storyboard note (Toshio Suzuki: boards underway since July 2016): https://www.animenewsnetwork.com/news/2023-07-14/hayao-miyazaki-the-boy-and-the-heron-film-unveils-cast-staff-story-n-american-theatrical-release/.200296
+
+GKIDS clips above are the distributor’s official trailers. Ghibli stills were resized to 960×540 WebP with a center crop so every card frame shares one aspect ratio.
+
+### Akira (1988) and Macross Plus (1994)
+
+- Akira frames are from the trailer preserved at https://archive.org/details/turner_video_1652 (red bike, tunnel, headlight streaks). Storyboard essay: https://animationobsessive.substack.com/p/4-the-art-of-an-otomo-storyboard . Official clip: https://www.youtube.com/watch?v=E-FH3O_753Q
+- Macross Plus frames are from the Manga Entertainment DVD trailer at https://archive.org/details/e17586_235 (cockpit, missile smoke, desert wide). Itano on drawing those missiles, including the Macross Plus timing: http://www.style.fm/as/01_talk/itano06.shtml
+
+Howl’s Moving Castle, Ponyo, The Cat Returns, Arrietty, Castle in the Sky, Nausicaä, and Porco Rosso were taken off the fight row. Their Ghibli stills remain on disk, but the fight section is kept for action whose study link is a storyboard essay, an animator breakdown, or a director credit for the boards. Whisper of the Heart, Kiki’s Delivery Service, The Wind Rises, and The Boy and the Heron stay in emotion and openings.
+
+### Not added, because three official frames could not be saved
+
+YouTube downloads were blocked from this environment, so trailer frame-grabs were not used. These pages were checked and left off the grid rather than paired with invented frames:
+
+- Akira — Katsuhiro Otomo on storyboarding the film in advance: https://www.animenewsnetwork.com/convention/2012/katsuhiro-otomo-at-platform-international-animation-festival
+- REDLINE — Takeshi Koike and Katsuhito Ishii on drawing the storyboard, then a video storyboard: http://www.outsideintokyo.jp/j/interview/koike_ishii/index.html and the REDLINEofficial trailer https://www.youtube.com/watch?v=j9fhQVMzlC0
+- Paprika — Satoshi Kon interview on KON’S TONE: https://konstone.s-kon.net/modules/interview/index.php?content_id=21 and Sony Pictures Entertainment trailer https://www.youtube.com/watch?v=PIUqozzyW2k . The Sony Classics splash only offered a title card, not three scene frames.
+- Sword of the Stranger, Cowboy Bebop, Attack on Titan, Promare, One Punch Man season 1, Jujutsu Kaisen 0, and Your Name had a real trailer or an official page, but not three separable scene stills that could be saved here. Your Name’s official site publishes a collage and key art (https://www.kiminona.com/), not three single frames.
+
+Frames that were already in `assets/anime-storyboards/frames/` are unchanged. Their on-card source notes stay inside each existing case.
+
+---
+
+
 © Film Reframed — user-supplied Composition & Intention, Composing for Character, The 50 Compositions, Cinematic Chemistry, Composition for Editing, and lens-selection handouts. Teaching diagrams and extracted stills on non-book pages come from the supplied PDFs, not generated sketches. Film-still rights belong to their respective rights holders.
 
 Books/structure sketches restored unchanged from the previous local versions in library.js and editorial.js; the user’s exception applies only to index.html, books.html, hero-journey.html, three-act.html, freytag.html, and modern-monomyth.html.
