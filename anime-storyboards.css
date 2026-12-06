@@ -51,7 +51,7 @@ html[data-mode="en"] .as-card h2 .en{font-size:1em;color:inherit}
 .as-lesson{margin:0 0 .55rem;color:#f2f2ee;font-size:.84rem;line-height:1.45}
 .as-lesson .zh,.as-lesson .en{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;line-height:1.45;min-height:calc(1.45em * 3)}
 .as-lesson .en{color:#c3c3bd;margin-top:.12rem}
-.as-stills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:0}
+.as-stills{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;margin:0}
 .as-stills img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;background:#070707}
 .as-links{display:flex;flex-direction:column;gap:6px;margin-top:auto;padding-top:10px}
 .as-links a{display:flex;flex-direction:column;justify-content:flex-start;height:calc(1.35em * 2);overflow:hidden;color:#f4ee0a;text-decoration:underline;text-underline-offset:.16em;font-size:.76rem;line-height:1.35}

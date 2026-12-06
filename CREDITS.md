@@ -48,6 +48,13 @@ The Boy and the Heron storyboard note (Toshio Suzuki: boards underway since July
 
 GKIDS clips above are the distributor’s official trailers. Ghibli stills were resized to 960×540 WebP with a center crop so every card frame shares one aspect ratio.
 
+### Akira (1988) and Macross Plus (1994)
+
+- Akira frames are from the trailer preserved at https://archive.org/details/turner_video_1652 (red bike, tunnel, headlight streaks). Storyboard essay: https://animationobsessive.substack.com/p/4-the-art-of-an-otomo-storyboard . Official clip: https://www.youtube.com/watch?v=E-FH3O_753Q
+- Macross Plus frames are from the Manga Entertainment DVD trailer at https://archive.org/details/e17586_235 (cockpit, missile smoke, desert wide). Itano on drawing those missiles, including the Macross Plus timing: http://www.style.fm/as/01_talk/itano06.shtml
+
+Howl’s Moving Castle, Ponyo, The Cat Returns, Arrietty, Castle in the Sky, Nausicaä, and Porco Rosso were taken off the fight row. Their Ghibli stills remain on disk, but the fight section is kept for action whose study link is a storyboard essay, an animator breakdown, or a director credit for the boards. Whisper of the Heart, Kiki’s Delivery Service, The Wind Rises, and The Boy and the Heron stay in emotion and openings.
+
 ### Not added, because three official frames could not be saved
 
 YouTube downloads were blocked from this environment, so trailer frame-grabs were not used. These pages were checked and left off the grid rather than paired with invented frames:
