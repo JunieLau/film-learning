@@ -1,5 +1,21 @@
 # Credits and Source Records
 
+## Anime storyboard cases added after the Boruto page
+
+These stills sit in the original card layout. Rights stay with the films’ owners. Studio Ghibli’s gallery says the stills may be used within the bounds of common sense (常識の範囲でご自由にお使いください).
+
+- **Akira** (1988). Frames from the trailer preserved at https://archive.org/details/turner_video_1652 . Storyboard essay: https://animationobsessive.substack.com/p/4-the-art-of-an-otomo-storyboard . Clip: https://www.youtube.com/watch?v=E-FH3O_753Q
+- **Macross Plus** (1994). Frames from the Manga Entertainment DVD trailer at https://archive.org/details/e17586_235 . Ichiro Itano on drawing the missiles: http://www.style.fm/as/01_talk/itano06.shtml
+- **Ghost in the Shell** (1995). Production I.G steels c037-01, c174, c590 from https://www.production-ig.co.jp/works/ghost-in-the-shell/steels/01.html . The studio page credits Mamoru Oshii with direction and storyboards: https://www.production-ig.co.jp/works/ghost-in-the-shell/index.html . Clip: https://www.youtube.com/watch?v=R1K__7QhLaA . The steel files are the studio’s 240×130 releases.
+- **Demon Slayer: Mugen Train** (2020). Official story stills img_07, img_16, img_18: https://kimetsu.com/anime/mugenresshahen_movie/story/ . Clip: https://www.youtube.com/watch?v=EFUSUcbLHK0
+- **Dandadan**, episode 24 (2025). Official story-page stills: https://anime-dandadan.com/story/ . Clip: https://www.youtube.com/watch?v=No5t3ba0w0A
+- **Whisper of the Heart** stills 009, 018, 019: https://www.ghibli.jp/works/mimi/ . Clip: https://www.youtube.com/watch?v=J4lXUZTPAXg
+- **Kiki’s Delivery Service** stills 001, 009, 010: https://www.ghibli.jp/works/majo/ . Clip: https://www.youtube.com/watch?v=t6-fT0hjTvc
+- **The Wind Rises** stills 001, 004, 016: https://www.ghibli.jp/works/kazetachinu/ . Clip: https://www.youtube.com/watch?v=TXuswYJFrDM
+- **The Boy and the Heron** stills 013, 020, 045: https://www.ghibli.jp/works/kimitachi/ . Storyboard note: https://www.animenewsnetwork.com/news/2023-07-14/hayao-miyazaki-the-boy-and-the-heron-film-unveils-cast-staff-story-n-american-theatrical-release/.200296 . Clip: https://www.youtube.com/watch?v=t5khm-VjEu4
+
+Ghibli frames used here were saved as 960×540 WebP.
+
 © Film Reframed — user-supplied Composition & Intention, Composing for Character, The 50 Compositions, Cinematic Chemistry, Composition for Editing, and lens-selection handouts. Teaching diagrams and extracted stills on non-book pages come from the supplied PDFs, not generated sketches. Film-still rights belong to their respective rights holders.
 
 Books/structure sketches restored unchanged from the previous local versions in library.js and editorial.js; the user’s exception applies only to index.html, books.html, hero-journey.html, three-act.html, freytag.html, and modern-monomyth.html.
