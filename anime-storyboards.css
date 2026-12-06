@@ -75,3 +75,22 @@ html body.anime-course .as-hero .as-disclosure{margin:.45rem 0 .65rem}
 .as-general>summary{cursor:pointer;color:#f4ee71;font-weight:650;font-size:.94rem}
 .as-general>summary .en{color:#c5c6ae}
 .as-general[open]>summary{margin-bottom:1rem}
+
+.as-jumps{display:flex;gap:10px;flex-wrap:wrap;padding:8px 0 14px;margin-bottom:10px}
+.as-jumps a{display:inline-block;padding:9px 12px;border:1px solid #555847;color:#f4ee71;text-decoration:none;border-radius:6px;font-size:.84rem}
+.as-jumps a:hover,.as-jumps a:focus-visible{border-color:#f4ee71}
+.as-jumps b{padding-left:.3em;font-size:.68rem;color:#e5dec7}
+.as-group{margin-bottom:2.8rem;scroll-margin-top:90px}
+.as-group-head{border-bottom:1px solid #555847;margin:0 0 14px;padding:12px 0 7px}
+.as-group-head h2{font-size:clamp(1.3rem,2.2vw,1.95rem);margin:0 0 .35rem}
+.as-group-head p{font-size:.87rem;color:#c5c6ae;margin:0 0 .4rem}
+.as-frames{margin:.8rem 0 .75rem}
+.as-frames h4{font-size:.77rem;color:#f4ee71;margin:0 0 .45rem}
+.as-shots{display:grid;gap:7px}
+.as-card .as-shot{margin:0;display:grid;grid-template-columns:48% minmax(0,1fr);align-items:center;gap:8px;background:#24271e}
+.as-shot a{display:block;min-width:0}
+.as-shot a:focus-visible{outline:2px solid #f4ee71;outline-offset:2px}
+.as-shot img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#13150f}
+.as-card .as-shot figcaption{padding:.22rem .4rem .22rem 0;font-size:.68rem;line-height:1.43;color:#e3dfcf}
+.as-frame-source,.as-extra{font-size:.69rem!important;line-height:1.5!important;color:#bcbca4;margin:.45rem 0}
+.as-frame-source a{color:inherit;text-decoration:underline;text-underline-offset:2px}
