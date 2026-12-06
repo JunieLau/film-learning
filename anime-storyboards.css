@@ -1,96 +1,113 @@
-.anime-course{margin:0;color:#f2eee7;background:#11120f;color-scheme:dark}
+/* Animation storyboards — museum skin, five equal cards per row. */
+.anime-course{margin:0;background:#070707;color:#f2f2ee;color-scheme:dark}
 .anime-course *{box-sizing:border-box}
-.anime-course .as-main{width:min(100%,1560px);margin:0 auto;padding:clamp(22px,4vw,64px) clamp(15px,3vw,46px);max-width:none}
-.anime-course .as-hero{position:relative;isolation:isolate;padding:clamp(22px,4vw,60px);margin:0 0 24px;border:1px solid #77776c;background:linear-gradient(135deg,#282b23,#141611 66%);overflow:hidden}
-.as-hero::after{content:"";pointer-events:none;position:absolute;z-index:-1;inset:0 0 0 58%;opacity:.22;background:repeating-linear-gradient(-45deg,transparent 0 19px,#7a7b65 20px 21px);mask-image:linear-gradient(90deg,transparent,#000)}
-.as-overline{display:flex;justify-content:space-between;gap:14px;color:#f4ee71;letter-spacing:.14em;font:650 .76rem/1.3 ui-monospace,monospace}
-.as-hero h1{margin:.8rem 0 .25rem;font-weight:750;line-height:1.04;letter-spacing:-.035em;font-size:clamp(2.05rem,5vw,5rem)}
-.as-hero h1 .en{display:block;margin-top:.58rem;font-size:.48em;letter-spacing:-.015em;color:#c3c5b8}
+html body.anime-course main.as-main{width:min(94vw,1760px);max-width:none;margin-inline:auto;padding:28px 0 88px}
+.anime-course .as-hero{position:relative;isolation:isolate;padding:clamp(20px,3vw,40px) 0;margin:0 0 28px;border-bottom:1px solid #f4f4f0;background:transparent}
+.as-overline{display:flex;justify-content:space-between;gap:14px;color:#f4ee0a;letter-spacing:.14em;font:650 .76rem/1.3 ui-monospace,monospace}
+.as-hero h1{margin:.7rem 0 .2rem;font-weight:750;line-height:1.04;letter-spacing:-.035em;font-size:clamp(2rem,4.4vw,4.1rem);color:#f4ee0a}
+.as-hero h1 .en{display:block;margin-top:.4rem;font-size:.48em;letter-spacing:-.015em;color:#f2f2ee}
 html[data-mode="en"] .as-hero h1 .en{font-size:1em;color:inherit}
-.anime-course .as-lead{font-size:clamp(1.03rem,2vw,1.4rem);color:#f4ee71;margin:.95rem 0 .55rem}
-.anime-course .as-intro{max-width:68ch;font-size:.99rem;line-height:1.72;margin:.6rem 0;color:#e5e4da}
-.anime-course .as-disclosure{max-width:70ch;color:#bdbeb2;font-size:.82rem;line-height:1.65;margin:.6rem 0 1.15rem}
-.as-start{display:inline-flex;gap:.45rem;padding:.58rem .76rem;background:#f4ee71;color:#181805!important;font-weight:700;text-decoration:none}
-.as-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:start;scroll-margin-top:1rem}
-.as-card{min-width:0;overflow:hidden;background:#1b1d17;border:1px solid #555847;scroll-margin-top:1rem}
-.as-card figure{margin:0;background:#14160f}
-.as-cover{display:block;aspect-ratio:16/9;overflow:hidden;background:#26281e}
-.as-cover img{display:block;width:100%;height:100%;object-fit:cover}
-.as-card figcaption{display:flex;flex-wrap:wrap;min-height:2.8rem;align-content:center;column-gap:.45rem;padding:.3rem .68rem;color:#d1d1c3;font-size:.69rem;line-height:1.35}
-.as-credit{display:block;width:100%;color:#a9ab9e;font-size:.67rem}
-.as-copy{padding:.78rem}
-.as-copy h2,.as-copy h3{line-height:1.24;margin:0 0 .38rem;letter-spacing:0}
-.as-copy h2{font-size:1.12rem;color:#fffdf1;min-height:2.5em}
-.as-copy h2 .en{display:block;font-size:.76em;color:#bbbfae;margin-top:.18rem}
-html[data-mode="en"] .as-copy h2 .en{font-size:1em;color:inherit}
-.as-copy h3{font-size:.94rem;font-weight:600}
-.as-index{display:flex;align-items:baseline;flex-wrap:wrap;gap:.38rem;color:#f4ee71;font-size:.74rem;margin:0 0 .56rem;line-height:1.35}
-.as-index>span:first-child{font-family:ui-monospace,monospace;border:1px solid #767543;padding:.1rem .25rem}
-.as-meta{color:#bdbeb2;font-size:.73rem;line-height:1.4;margin:.58rem 0}
-.as-card details{border-block:1px solid #505245;margin-top:.72rem}
-.as-card summary{cursor:pointer;color:#f5eed1;padding:.65rem 0;font-size:.83rem;line-height:1.45;font-weight:650}
-.as-card ol{padding-left:1.35rem;margin:.3rem 0 .78rem}
-.as-card ol li,.as-exercise p{font-size:.85rem;line-height:1.63;margin:0 0 .56rem}
-.as-card li::marker{color:#f4ee71}
-.as-card li .en,.as-exercise p .en,.as-intro .en,.as-disclosure .en,.as-copy h3 .en{display:block;color:#c6c9b8}
-.as-exercise{margin:.5rem 0 .75rem;border-left:2px solid #f4ee71;padding:.2rem .55rem;background:#25291c}
-.as-exercise .as-label{font-size:.71rem;font-weight:720;color:#f4ee71;margin-bottom:.14rem}
-.as-exercise .as-label .en{display:inline;color:inherit}
-.as-links{display:flex;flex-direction:column;gap:.4rem;margin-top:.7rem}
-.as-links a,.as-footer a{color:#eeedaa;text-decoration:underline;text-underline-offset:.17em;font-size:.78rem;line-height:1.4;overflow-wrap:anywhere}
-.as-footer{border-top:1px solid #555847;margin-top:28px;padding-top:18px}
-.anime-course a:focus-visible,.as-card summary:focus-visible{outline:2px solid #f4ee71;outline-offset:2px}
-.as-skip{position:fixed;z-index:999;transform:translateY(-120%);background:#f4ee71;color:#111;padding:.6rem}
+.anime-course .as-lead{font-size:clamp(1.05rem,2vw,1.35rem);color:#f2f2ee;margin:.8rem 0 .4rem;max-width:62ch}
+.anime-course .as-intro{max-width:68ch;font-size:1rem;line-height:1.7;margin:.35rem 0 0;color:#c3c3bd}
+.as-start{display:inline-flex;gap:.45rem;margin-top:1rem;padding:.58rem .8rem;background:#f4ee0a;color:#141407!important;font-weight:700;text-decoration:none}
+.as-start .en{color:inherit!important}
+
+.as-howto{margin:0 0 22px;padding:0 0 8px;max-width:78ch}
+.as-howto h2{margin:0 0 .45rem;font-size:clamp(1.35rem,2vw,1.7rem);color:#f4ee0a;line-height:1.25}
+.as-howto h2 .en{display:block;margin-top:.2rem;font-size:.72em;color:#f2f2ee}
+.as-howto p{margin:0 0 .7rem;font-size:.98rem;line-height:1.7;color:#f2f2ee}
+.as-howto ol{margin:.2rem 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.as-howto li{margin:0;padding:12px 12px 14px;background:#101010;border-top:2px solid #f4ee0a;min-height:100%}
+.as-howto li strong{display:block;color:#f4ee0a;font-size:.78rem;letter-spacing:.04em;margin-bottom:.35rem}
+.as-howto li span{display:block;font-size:.92rem;line-height:1.55}
+.as-howto li .en{color:#c3c3bd;margin-top:.28rem}
+
+.as-jumps{display:flex;gap:10px;flex-wrap:wrap;padding:4px 0 18px;margin:0 0 8px}
+.as-jumps a{display:inline-block;padding:9px 12px;border:1px solid #3a3a36;color:#f4ee0a;text-decoration:none;font-size:.86rem}
+.as-jumps a:hover,.as-jumps a:focus-visible{border-color:#f4ee0a}
+.as-jumps b{padding-left:.35em;font-size:.72rem;color:#f2f2ee;font-weight:650}
+
+.as-group{margin:0 0 36px;scroll-margin-top:90px}
+.as-group-head{border-bottom:1px solid #3a3a36;margin:0 0 14px;padding:8px 0 8px}
+.as-group-head h2{font-size:clamp(1.35rem,2.2vw,1.9rem);margin:0 0 .3rem;color:#f4ee0a}
+.as-group-head h2 .en{display:block;font-size:.62em;color:#f2f2ee;margin-top:.15rem}
+.as-group-head p{font-size:.9rem;color:#c3c3bd;margin:0}
+
+/* Five equal columns. 1280 and 1440 stay on five. */
+.as-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;align-items:stretch}
+.as-card{min-width:0;height:100%;display:flex;flex-direction:column;background:#101010;border:1px solid #3a3a36;color:#f2f2ee;position:relative}
+.as-card.is-open{border-color:#f4ee0a}
+.as-face{display:flex;flex-direction:column;height:100%;min-width:0;padding:12px 12px 10px;cursor:pointer}
+.as-kicker{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:1.35em 1.35em;column-gap:.4rem;align-items:center;margin:0 0 .45rem;color:#f4ee0a;font-size:.74rem;line-height:1.35;height:calc(1.35em * 2);overflow:hidden}
+.as-kicker .zh,.as-kicker .en{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35;height:1.35em}
+.as-kicker .zh{grid-column:2;grid-row:1}
+.as-kicker .en{grid-column:2;grid-row:2}
+.as-num{grid-column:1;grid-row:1 / span 2;align-self:center;font-family:ui-monospace,monospace;border:1px solid #f4ee0a;padding:.05rem .28rem;line-height:1.3}
+.as-card h2{margin:0 0 .35rem;font-size:1.02rem;line-height:1.28;letter-spacing:0;color:#f2f2ee;font-weight:750}
+.as-card h2 .zh,.as-card h2 .en{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.28;min-height:calc(1.28em * 2)}
+.as-card h2 .en{font-size:.78em;color:#c3c3bd;margin-top:.16rem;font-weight:650}
+html[data-mode="en"] .as-card h2 .en{font-size:1em;color:inherit}
+.as-meta{margin:0 0 .4rem;color:#c3c3bd;font-size:.75rem;line-height:1.35;min-height:calc(1.35em * 2);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.as-lesson{margin:0 0 .55rem;color:#f2f2ee;font-size:.84rem;line-height:1.45}
+.as-lesson .zh,.as-lesson .en{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;line-height:1.45;min-height:calc(1.45em * 3)}
+.as-lesson .en{color:#c3c3bd;margin-top:.12rem}
+.as-stills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:0}
+.as-stills img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;background:#070707}
+.as-links{display:flex;flex-direction:column;gap:6px;margin-top:auto;padding-top:10px}
+.as-links a{display:flex;flex-direction:column;justify-content:flex-start;height:calc(1.35em * 2);overflow:hidden;color:#f4ee0a;text-decoration:underline;text-underline-offset:.16em;font-size:.76rem;line-height:1.35}
+.as-links a .zh,.as-links a .en{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35;height:1.35em}
+html[data-mode="zh"] .as-face .as-links a,html[data-mode="en"] .as-face .as-links a{height:1.35em}
+.as-expand{display:flex;flex-direction:column;justify-content:flex-start;gap:0;width:100%;min-height:calc(1.35em * 3 + 18px);margin-top:8px;padding:8px 0 2px;border:0;border-top:1px solid #3a3a36;background:transparent;color:#f4ee0a;font:650 .78rem/1.35 inherit;text-align:left;cursor:pointer}
+.as-expand .zh,.as-expand .en{white-space:normal}
+html[data-mode="zh"] .as-expand,html[data-mode="en"] .as-expand{min-height:calc(1.35em + 18px)}
+.as-expand .en{display:block;color:#c3c3bd;font-weight:550}
+.as-card.is-open .as-expand{color:#141407;background:#f4ee0a;border-top-color:#f4ee0a;padding:8px 8px 2px}
+.as-card.is-open .as-expand .en{color:#141407}
+
+.as-drawer{grid-column:1 / -1;background:#101010;border:1px solid #f4ee0a;padding:16px 16px 18px;min-width:0}
+.as-study[hidden]{display:none!important}
+.as-study h3{margin:0 0 .7rem;font-size:.95rem;color:#f4ee0a}
+.as-frames{margin:0 0 .8rem}
+.as-frames h4{font-size:.78rem;color:#f4ee0a;margin:0 0 .5rem}
+.as-shots{display:grid;gap:8px}
+.as-card .as-shot,.as-study .as-shot{margin:0;display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr);align-items:center;gap:10px;background:#161616}
+.as-shot img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#070707}
+.as-shot figcaption,.as-study .as-shot figcaption{padding:.3rem .5rem .3rem 0;font-size:.8rem;line-height:1.45;color:#f2f2ee}
+.as-study ol{padding-left:1.3rem;margin:.2rem 0 .8rem}
+.as-study ol li{font-size:.92rem;line-height:1.65;margin:0 0 .55rem}
+.as-study li::marker{color:#f4ee0a}
+.as-study li .en,.as-exercise p .en,.as-extra .en,.as-frame-source .en{display:block;color:#c3c3bd;margin-top:.12rem}
+.as-exercise{margin:.4rem 0 .8rem;border-left:2px solid #f4ee0a;padding:.35rem .7rem;background:#161616}
+.as-exercise .as-label{font-size:.74rem;font-weight:720;color:#f4ee0a;margin-bottom:.15rem}
+.as-exercise p{font-size:.9rem;line-height:1.65;margin:0}
+.as-frame-source,.as-extra{font-size:.78rem;line-height:1.5;color:#c3c3bd;margin:.35rem 0}
+.as-study .as-links{margin-top:.6rem;height:auto}
+.as-study .as-links a{display:block;height:auto;overflow:visible;margin:0 0 .4rem}
+.as-study .as-links a .zh,.as-study .as-links a .en{white-space:normal;height:auto;overflow:visible;text-overflow:clip}
+.as-footer{border-top:1px solid #3a3a36;margin-top:12px;padding-top:18px}
+.as-footer a{color:#f4ee0a}
+.anime-course a:focus-visible,.as-expand:focus-visible,.as-face:focus-visible{outline:2px solid #f4ee0a;outline-offset:2px}
+.as-skip{position:fixed;z-index:999;transform:translateY(-120%);background:#f4ee0a;color:#141407;padding:.6rem}
 .as-skip:focus{transform:none}
 html[data-mode="zh"] .anime-course .en,html[data-mode="en"] .anime-course .zh{display:none!important}
-html[data-mode="bi"] .as-index .en,html[data-mode="bi"] .as-links .en,html[data-mode="bi"] .as-card summary .en,html[data-mode="bi"] .as-card figcaption .en{display:block;color:#bdbeb2}
-@media(max-width:1040px){.as-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:530px){.as-grid{grid-template-columns:minmax(0,1fr)}.as-overline{letter-spacing:.08em}.as-copy h2{min-height:0}.anime-course .as-main{padding-top:18px}}
-.as-filmstrip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:.45rem}
-.as-filmstrip a{min-width:0;background:#25291c}
-.as-filmstrip img{width:100%;height:auto;aspect-ratio:16/9;display:block;object-fit:cover}
-.as-strip-label{font-size:.68rem;color:#bcbeae;margin:.22rem 0 .65rem;line-height:1.45}
-.as-strip-label .en{display:block}
-.anime-course .as-index>.zh,.anime-course .as-index>.en{margin:0}
-.anime-course .as-index>.zh,.anime-course .as-index>.en,.anime-course .as-lead>.zh{display:inline}
-.anime-course .as-links a{position:relative;padding-right:1rem}
-.anime-course .as-links a>[aria-hidden]{position:absolute;right:0;top:0}
-.anime-course .as-card summary{display:list-item;padding-block:.55rem}
-.anime-course .as-card summary .zh{display:inline}
-.anime-course .as-card summary .en{display:block;padding-left:1.05em}
-.anime-course .as-card .as-copy>.as-index{display:flex}
-html body.anime-course .as-main{padding-top:clamp(16px,2vw,32px)}
-html body.anime-course .as-hero{padding:clamp(19px,3vw,38px)}
-html body.anime-course main .as-hero h1{margin:.65rem 0 .35rem!important;font-size:clamp(2rem,4.4vw,4.1rem)!important;line-height:1.02!important}
-html[data-mode="bi"] body.anime-course main .as-hero h1 .en{font-size:.47em!important;line-height:1.16!important;margin-top:.35rem!important}
-html body.anime-course .as-hero p{line-height:1.48}
-html body.anime-course .as-start{font-size:.86rem;line-height:1.3}
-html body.anime-course .as-start .en{color:inherit!important}
-html body.anime-course .as-hero .as-lead{margin:.68rem 0 .35rem}
-html body.anime-course .as-hero .as-intro{margin:.4rem 0}
-html body.anime-course .as-hero .as-disclosure{margin:.45rem 0 .65rem}
-.as-cover.as-poster img{object-fit:contain}
-.as-card.action-study figcaption{min-height:2.55rem}
-.as-general{margin-top:2.25rem;border-block:1px solid #555847;padding:1rem 0}
-.as-general>summary{cursor:pointer;color:#f4ee71;font-weight:650;font-size:.94rem}
-.as-general>summary .en{color:#c5c6ae}
-.as-general[open]>summary{margin-bottom:1rem}
+html[data-mode="en"] .as-card h2 .en,html[data-mode="zh"] .as-card h2 .zh{font-size:1em;color:inherit}
+html[data-mode="zh"] .as-kicker{height:1.35em}
+html[data-mode="en"] .as-kicker{height:1.35em}
+html[data-mode="en"] .as-kicker .en{grid-row:1}
+html[data-mode="bi"] .as-expand .en{display:block}
 
-.as-jumps{display:flex;gap:10px;flex-wrap:wrap;padding:8px 0 14px;margin-bottom:10px}
-.as-jumps a{display:inline-block;padding:9px 12px;border:1px solid #555847;color:#f4ee71;text-decoration:none;border-radius:6px;font-size:.84rem}
-.as-jumps a:hover,.as-jumps a:focus-visible{border-color:#f4ee71}
-.as-jumps b{padding-left:.3em;font-size:.68rem;color:#e5dec7}
-.as-group{margin-bottom:2.8rem;scroll-margin-top:90px}
-.as-group-head{border-bottom:1px solid #555847;margin:0 0 14px;padding:12px 0 7px}
-.as-group-head h2{font-size:clamp(1.3rem,2.2vw,1.95rem);margin:0 0 .35rem}
-.as-group-head p{font-size:.87rem;color:#c5c6ae;margin:0 0 .4rem}
-.as-frames{margin:.8rem 0 .75rem}
-.as-frames h4{font-size:.77rem;color:#f4ee71;margin:0 0 .45rem}
-.as-shots{display:grid;gap:7px}
-.as-card .as-shot{margin:0;display:grid;grid-template-columns:48% minmax(0,1fr);align-items:center;gap:8px;background:#24271e}
-.as-shot a{display:block;min-width:0}
-.as-shot a:focus-visible{outline:2px solid #f4ee71;outline-offset:2px}
-.as-shot img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#13150f}
-.as-card .as-shot figcaption{padding:.22rem .4rem .22rem 0;font-size:.68rem;line-height:1.43;color:#e3dfcf}
-.as-frame-source,.as-extra{font-size:.69rem!important;line-height:1.5!important;color:#bcbca4;margin:.45rem 0}
-.as-frame-source a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:1100px){
+  .as-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .as-howto ol{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+  .as-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .as-card .as-shot,.as-study .as-shot{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:520px){
+  .as-grid{grid-template-columns:minmax(0,1fr)}
+  .as-overline{letter-spacing:.06em}
+  html body.anime-course main.as-main{padding-top:16px}
+  .as-card h2 .zh,.as-card h2 .en,.as-lesson .zh,.as-lesson .en,.as-meta{min-height:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
