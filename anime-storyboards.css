@@ -69,3 +69,9 @@ html body.anime-course .as-start .en{color:inherit!important}
 html body.anime-course .as-hero .as-lead{margin:.68rem 0 .35rem}
 html body.anime-course .as-hero .as-intro{margin:.4rem 0}
 html body.anime-course .as-hero .as-disclosure{margin:.45rem 0 .65rem}
+.as-cover.as-poster img{object-fit:contain}
+.as-card.action-study figcaption{min-height:2.55rem}
+.as-general{margin-top:2.25rem;border-block:1px solid #555847;padding:1rem 0}
+.as-general>summary{cursor:pointer;color:#f4ee71;font-weight:650;font-size:.94rem}
+.as-general>summary .en{color:#c5c6ae}
+.as-general[open]>summary{margin-bottom:1rem}
